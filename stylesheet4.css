@@ -1,0 +1,50 @@
+html{background-color:#e0d3c7; }
+.container{
+    background-color:#694429;
+    padding-bottom: 10;
+}
+.image{
+    float: left;
+    padding-left: 10;
+    padding-top: 10;
+    padding-right: 10;
+}
+.title{
+    font-family: monospace;
+    color: white;
+    padding-left: 10;
+    padding-top: 10;
+}
+a{
+    font-family: monospace;
+   color: white;
+}
+.navbar{
+   margin-right: 10;
+margin-top: -48;
+float: right;
+color: white;
+}
+.address{
+    color:  #694429;
+}
+.text1{
+    float: right;
+    width: 400;
+    padding: 50;
+    border: #885f43 3px solid;
+    margin-right: 170;
+    margin-top: 90;
+}
+h3{
+    color:  #694429;
+}
+.grid-conatiner{
+    display: inline-grid;
+    grid-template-columns: auto auto;
+     column-gap: 5px;
+    grid-row-gap: 5px;
+}
+.Gitem{
+   border:white 5px solid;
+}
